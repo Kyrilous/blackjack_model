@@ -32,6 +32,10 @@ public class Hand {
         return cards.size() == 2 && total() == 21;
     }
 
+    public boolean hasTwentyOne() {
+        return total() == 21;
+    }
+
     public boolean isBust() {
         return total() > 21;
     }
