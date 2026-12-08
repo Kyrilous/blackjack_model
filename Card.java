@@ -1,6 +1,6 @@
 public class Card {
     private final String rank;
-    private final String value;
+    private final int value;
 
     public Card(String rank, int value) {
         this.rank = rank;
@@ -11,12 +11,12 @@ public class Card {
         return rank;
     }
 
-    public String getValue() {
+    public int getValue() {
         return value;
     }
 
     public boolean isAce() {
-        return rank.equals("Ace");
+        return rank.equals("A");
     }
 
     @Override

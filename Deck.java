@@ -28,4 +28,11 @@ public class Deck {
         Collections.shuffle(cards, random);
     }
 
+    public Card draw() {
+        return cards.remove(cards.size() - 1);
+    }
+
+    public int cardsLeft() {
+        return cards.size();
+    }
 }
